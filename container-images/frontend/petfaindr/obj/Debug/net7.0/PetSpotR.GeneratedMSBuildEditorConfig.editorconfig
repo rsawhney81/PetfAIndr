@@ -1,0 +1,73 @@
+is_global = true
+build_property.TargetFramework = net7.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = PetSpotR
+build_property.RootNamespace = PetSpotR
+build_property.ProjectDir = C:\TTK\FHNW\2-MSc\Assignment\PetfAIndr-ORIG-All-In-IaC\container-images\frontend\PetSpotR\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 7.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\TTK\FHNW\2-MSc\Assignment\PetfAIndr-ORIG-All-In-IaC\container-images\frontend\PetSpotR
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 7.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/App.razor]
+build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/Pages/Status.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RhdHVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/Pages/Found.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm91bmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-u5rdnx50n5
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/Pages/FoundPet.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm91bmRQZXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-5chngpcpto
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/Pages/Index.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXgucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-28xoae560s
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/Pages/Lost.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9zdC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-huwnc36cku
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/Pages/LostPet.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9zdFBldC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-2i2o0hm5ir
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/Pages/SubmitFound.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3VibWl0Rm91bmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-o07y6bjdse
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/Pages/SubmitLost.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3VibWl0TG9zdC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-tznzy3uaei
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/Shared/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-1bshfanacg
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/TTK/FHNW/2-MSc/Assignment/PetfAIndr-ORIG-All-In-IaC/container-images/frontend/PetSpotR/Pages/_Host.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX0hvc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 

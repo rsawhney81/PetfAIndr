@@ -1,0 +1,80 @@
+@description('The kube config for the target Kubernetes cluster.')
+@secure()
+param kubeConfig string
+
+@description('Address of the container registry where container resides')
+param containerRegistry string
+
+@description('Tag of container to use')
+param containerTag string = '4'
+
+extension kubernetes with {
+  kubeConfig: kubeConfig
+  namespace: 'default'
+}
+
+resource frontendDeployment 'apps/Deployment@v1' = {
+  metadata: {
+    name: 'frontend'
+    labels: {
+      app: 'frontend'
+    }
+  }
+  spec: {
+    replicas: 1
+    selector: {
+      matchLabels: {
+        app: 'frontend'
+      }
+    }
+    template: {
+      metadata: {
+        labels: {
+          app: 'frontend'
+        }
+        annotations: {
+          'dapr.io/enabled': 'true'
+          'dapr.io/app-id': 'frontend'
+          'dapr.io/app-port': '80'
+        }
+      }
+      spec: {
+        containers: [
+          {
+            name: 'frontend'
+            image: '${containerRegistry}/petf:${containerTag}'
+            imagePullPolicy: 'Always'
+            ports: [
+              { 
+                name: 'http'
+                containerPort: 80 
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
+
+resource frontendService 'core/Service@v1' = {
+  metadata: {
+    name: 'frontend-svc'
+    labels: {
+      app: 'frontend-svc'
+    }
+  }
+  spec: {
+    selector: {
+      app: 'frontend'
+    }
+    ports: [
+      {
+        port: 80
+        targetPort: 'http'
+        protocol: 'TCP'
+      }
+    ]
+    type: 'LoadBalancer'
+  }
+}

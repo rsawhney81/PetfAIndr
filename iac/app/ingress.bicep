@@ -1,0 +1,39 @@
+@description('The kube config for the target Kubernetes cluster.')
+@secure()
+param kubeConfig string
+
+extension kubernetes with {
+  kubeConfig: kubeConfig
+  namespace: 'default'
+}
+
+resource ingress 'networking.k8s.io/Ingress@v1' = {
+  metadata: {
+    name: 'frontend'
+    annotations: {
+      'kubernetes.io/ingress.class': 'addon-http-application-routing'
+    }
+  }
+  spec: {
+    rules: [
+      {
+        http: {
+          paths: [
+            {
+              path: '/'
+              pathType: 'Prefix'
+              backend: {
+                service: {
+                  name: 'frontend'
+                  port: {
+                    number: 80
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
